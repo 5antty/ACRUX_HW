@@ -7,4 +7,6 @@
 	(lib (name "memflash") (type "KiCad") (uri "${KIPRJMOD}/memflash.pretty") (options "") (descr ""))
 	(lib (name "buzzer_module") (type "KiCad") (uri "${KIPRJMOD}/buzzer_module.pretty") (options "") (descr ""))
 	(lib (name "encodedr_module") (type "KiCad") (uri "${KIPRJMOD}/encodedr_module.pretty") (options "") (descr ""))
+	(lib (name "servo_pin") (type "KiCad") (uri "${KIPRJMOD}/servo_pin.pretty") (options "") (descr ""))
+	(lib (name "cny70_pinnes") (type "KiCad") (uri "${KIPRJMOD}/cny70_pinnes.pretty") (options "") (descr ""))
 )

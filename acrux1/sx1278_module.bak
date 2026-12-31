@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "sx1278_module:tira de pines"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61,20 +61,18 @@
 				)
 			)
 		)
-		(symbol "sx1278_0_1"
+		(symbol "sx1278_1_1"
 			(rectangle
 				(start -10.16 -3.81)
 				(end 10.16 -26.67)
 				(stroke
 					(width 0)
-					(type default)
+					(type solid)
 				)
 				(fill
-					(type none)
+					(type background)
 				)
 			)
-		)
-		(symbol "sx1278_1_1"
 			(pin input line
 				(at -12.7 -6.35 0)
 				(length 2.54)
